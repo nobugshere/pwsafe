@@ -74,6 +74,7 @@ list(APPEND PWSAFE_HDR_LIST
     src/ui/wxWidgets/ManageFiltersTable.h
     src/ui/wxWidgets/StrengthMeter.h
     src/ui/wxWidgets/PWSLocale.h
+    src/ui/wxWidgets/PWSHelp.h
     )
 
 
