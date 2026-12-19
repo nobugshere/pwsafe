@@ -401,6 +401,7 @@
 		5762BC312DE7E3BF00322CA5 /* safeutils-internal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "safeutils-internal.h"; sourceTree = "<group>"; };
 		5762BC322DE7E3BF00322CA5 /* search-internal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "search-internal.h"; sourceTree = "<group>"; };
 		57658D7D2FA3C2B100DD0972 /* run.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = run.cpp; path = unix/run.cpp; sourceTree = "<group>"; };
+		5771AB0930D617AA0005A567 /* PWSHelp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PWSHelp.h; sourceTree = "<group>"; };
 		5797236C2DDD5E5A001582BE /* coretest */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = coretest; sourceTree = BUILT_PRODUCTS_DIR; };
 		579BDA4E2C55F0A1004C727B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		57BA8DA530D87C180069EE1D /* pboard.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = pboard.mm; sourceTree = "<group>"; };
@@ -1732,6 +1733,7 @@
 				D3A1DCDD261B4AFC0014A300 /* PWFiltersTable.h */,
 				D364EC392632D0D800ECA59F /* PWFiltersTypeDlg.h */,
 				E6ADBA1C1195709A004E2BE5 /* PWSafeApp.h */,
+				5771AB0930D617AA0005A567 /* PWSHelp.h */,
 				57CC07053033D4FC005C4A29 /* PWSLocale.h */,
 				E6C94E921FA20593008F0072 /* QRCodeDlg.h */,
 				E6C94E941FA205E9008F0072 /* QREncode.h */,

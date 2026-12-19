@@ -24,7 +24,6 @@
 ////@begin includes
 #include <wx/cmdline.h>
 #include <wx/fs_arc.h>
-#include <wx/html/helpctrl.h>
 #include <wx/propdlg.h>
 #include <wx/snglinst.h>
 #include <wx/taskbar.h>
@@ -65,6 +64,7 @@
 #include "version.h"
 #include "wxMessages.h"
 #include "Clipboard.h"
+#include "PWSHelp.h"
 #ifndef NO_YUBI
 #include "YubiMixin.h"
 #endif
@@ -125,26 +125,6 @@ public:
   }
 };
 #endif
-
-// Implement event filter that opens the system browser for external links in Help
-class HtmlLinkFilter : public wxEventFilter
-{
-public:
-  int FilterEvent(wxEvent& event) override
-  {
-    if (event.GetEventType() == wxEVT_HTML_LINK_CLICKED) {
-      wxHtmlLinkEvent& htmlEvent = static_cast<wxHtmlLinkEvent&>(event);
-      wxString href = htmlEvent.GetLinkInfo().GetHref();
-      if (href.StartsWith("http://"))
-        href = "https://" + href.Mid(7);
-      if (href.StartsWith("https://")) {
-        wxLaunchDefaultBrowser(href);
-        return Event_Processed;
-      }
-    }
-    return Event_Skip; // All other events pass through normally
-  }
-};
 
 static RestrainLog restLog(wxLOG_Info);
 
@@ -1013,16 +993,15 @@ void PWSafeApp::OnHelp(wxCommandEvent& evt)
   if (!isHelpActivated)
     return;
   
+  auto &help = PWSHelp::PWSGetHelpInstance();
+  help.AddBook(helpFileNamePath); // In case the language has changed
+
   wxWindow* window = wxDynamicCast(evt.GetEventObject(), wxWindow);
-  // Register custom event filter for opening external links in the system browser
-  HtmlLinkFilter linkFilter;
-  wxEvtHandler::AddFilter(&linkFilter);
-  
+
   if (window) {
     //The window associated with the event is typically the Help button.  Fail if
     //we can't get to its parent
     if (window->GetId() == wxID_HELP && ((window = window->GetParent()) == nullptr)) {
-      wxEvtHandler::RemoveFilter(&linkFilter);
       return;
     }
 
@@ -1047,19 +1026,18 @@ void PWSafeApp::OnHelp(wxCommandEvent& evt)
     StringToStringMap& helpmap = GetHelpMap();
     StringToStringMap::iterator itr = helpmap.find(keyName);
     if (itr != helpmap.end()) {
-      wxHtmlModalHelp help(window, helpFileNamePath, itr->second, wxHF_DEFAULT_STYLE);
+      help.Display(itr->second);
     }
-    else {
+    else { // keyName not found in map
       msg << _("Please inform the developers.");
       wxMessageBox(msg, _("Help Undefined"), wxOK | wxICON_EXCLAMATION);
-    } // keyName not found in map
+    }
   }
   else {
     //just display the main page.  Could happen if the click came from a menu instead of
     //a button, like for the top-level frame
-    wxHtmlModalHelp help(wxGetApp().GetTopWindow(), helpFileNamePath, wxT(""), wxHF_DEFAULT_STYLE);
+    help.DisplayContents();
   }
-  wxEvtHandler::RemoveFilter(&linkFilter);
 }
 
 PWSafeApp::StringToStringMap& PWSafeApp::GetHelpMap()
