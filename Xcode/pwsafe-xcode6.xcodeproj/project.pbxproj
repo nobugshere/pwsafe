@@ -41,7 +41,7 @@
 		5762BC2F2DE7E38800322CA5 /* searchaction.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E6EBC8151D17165300AF61CD /* searchaction.cpp */; };
 		5762BC302DE7E38800322CA5 /* strutils.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E6EBC8181D17184F00AF61CD /* strutils.cpp */; };
 		57658D7E2FA3C2B100DD0972 /* run.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57658D7D2FA3C2B100DD0972 /* run.cpp */; };
-		578DF902302813A20045582C /* media.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A2D181451C8FF86C0018AE03 /* media.cpp */; };
+		578DF902302813A20045582C /* media.mm in Sources */ = {isa = PBXBuildFile; fileRef = A2D181451C8FF86C0018AE03 /* media.mm */; };
 		579BDA4F2C55F0A1004C727B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 579BDA4E2C55F0A1004C727B /* Assets.xcassets */; };
 		57BA8DA630D87C180069EE1D /* pboard.mm in Sources */ = {isa = PBXBuildFile; fileRef = 57BA8DA530D87C180069EE1D /* pboard.mm */; };
 		57BD7D042B19BEC2005C0123 /* helpEN.zip in Resources */ = {isa = PBXBuildFile; fileRef = E690B95612984B1D007EA508 /* helpEN.zip */; };
@@ -254,6 +254,14 @@
 		E6EE845711E87E9800B01518 /* Validate.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E6EE845611E87E9800B01518 /* Validate.cpp */; };
 		E6F8DC1F1D132618007DFBEC /* MenuViewHandlers.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E6F8DC1E1D132618007DFBEC /* MenuViewHandlers.cpp */; };
 		E6F8DC221D132657007DFBEC /* RUEList.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E6F8DC201D132657007DFBEC /* RUEList.cpp */; };
+		F20000000000000000000001 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* UniformTypeIdentifiers.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000002 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* UniformTypeIdentifiers.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000003 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* UniformTypeIdentifiers.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000004 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* UniformTypeIdentifiers.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000005 /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* CoreServices.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000006 /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* CoreServices.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000007 /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* CoreServices.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		F20000000000000000000008 /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* CoreServices.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -458,7 +466,7 @@
 		8ED7E1C329D9F24C0012034B /* SetDatabaseIdDlg.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = SetDatabaseIdDlg.cpp; sourceTree = "<group>"; };
 		92D844B89F2CE45C245DF902 /* RFC4648_Base32Decoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RFC4648_Base32Decoder.h; path = crypto/RFC4648_Base32Decoder.h; sourceTree = "<group>"; };
 		A23A44F1A205CE6DD9992D6A /* TotpCore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TotpCore.h; sourceTree = "<group>"; };
-		A2D181451C8FF86C0018AE03 /* media.cpp */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; path = media.cpp; sourceTree = "<group>"; };
+		A2D181451C8FF86C0018AE03 /* media.mm */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 4; lastKnownFileType = sourcecode.cpp.objcpp; lineEnding = 0; path = media.mm; sourceTree = "<group>"; };
 		A2FE25811C5ACF7500210C36 /* Item.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Item.cpp; sourceTree = "<group>"; };
 		A2FE25821C5ACF7500210C36 /* Item.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Item.h; sourceTree = "<group>"; };
 		A2FE25831C5ACF7500210C36 /* ItemAtt.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ItemAtt.cpp; sourceTree = "<group>"; };
@@ -1019,6 +1027,8 @@
 		E6F8DC1E1D132618007DFBEC /* MenuViewHandlers.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = MenuViewHandlers.cpp; sourceTree = "<group>"; };
 		E6F8DC201D132657007DFBEC /* RUEList.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = RUEList.cpp; sourceTree = "<group>"; };
 		E6F8DC211D132657007DFBEC /* RUEList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RUEList.h; sourceTree = "<group>"; };
+		F10000000000000000000001 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
+		F10000000000000000000002 /* CoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreServices.framework; path = System/Library/Frameworks/CoreServices.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1032,6 +1042,8 @@
 				AC5EDDE42FFED65D0073460C /* IOKit.framework in Frameworks */,
 				AC5EDDE82FFED6B00073460C /* QuartzCore.framework in Frameworks */,
 				5762BC1B2DE7E26800322CA5 /* AppKit.framework in Frameworks */,
+				F20000000000000000000007 /* CoreServices.framework in Frameworks */,
+				F20000000000000000000003 /* UniformTypeIdentifiers.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1045,6 +1057,8 @@
 				5700B9942DF260BC0067D2D9 /* IOKit.framework in Frameworks */,
 				5700B9922DF25C020067D2D9 /* QuartzCore.framework in Frameworks */,
 				57E951B62DE937D200DE9640 /* AppKit.framework in Frameworks */,
+				F20000000000000000000008 /* CoreServices.framework in Frameworks */,
+				F20000000000000000000004 /* UniformTypeIdentifiers.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1058,6 +1072,8 @@
 				AC5EDDEA2FFED6F20073460C /* IOKit.framework in Frameworks */,
 				AC5EDDE92FFED6E50073460C /* QuartzCore.framework in Frameworks */,
 				5700B9932DF260210067D2D9 /* AppKit.framework in Frameworks */,
+				F20000000000000000000006 /* CoreServices.framework in Frameworks */,
+				F20000000000000000000002 /* UniformTypeIdentifiers.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1074,6 +1090,8 @@
 				D3A7B67E254824CB00E780B8 /* AppKit.framework in Frameworks */,
 				E6C94E9A1FA33BA6008F0072 /* QuartzCore.framework in Frameworks */,
 				E6B1449412B26D7E00415AAE /* IOKit.framework in Frameworks */,
+				F20000000000000000000005 /* CoreServices.framework in Frameworks */,
+				F20000000000000000000001 /* UniformTypeIdentifiers.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1161,6 +1179,8 @@
 				E6C94E991FA33BA6008F0072 /* QuartzCore.framework */,
 				D3A7B67C254824C000E780B8 /* AppKit.framework */,
 				D3A7B656254817F700E780B8 /* Foundation.framework */,
+				F10000000000000000000002 /* CoreServices.framework */,
+				F10000000000000000000001 /* UniformTypeIdentifiers.framework */,
 				E0A70B9A21C905A500A2FEA8 /* libcurl.tbd */,
 			);
 			name = Frameworks;
@@ -1772,7 +1792,7 @@
 		E6C1253511E1B2BA00D22D92 /* mac */ = {
 			isa = PBXGroup;
 			children = (
-				A2D181451C8FF86C0018AE03 /* media.cpp */,
+				A2D181451C8FF86C0018AE03 /* media.mm */,
 				E6C6876D137C406300A916C1 /* UUID.cpp */,
 				E6C1255911E1B35600D22D92 /* macsendstring.cpp */,
 				E6C1255A11E1B35600D22D92 /* macsendstring.h */,
@@ -2352,7 +2372,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				578DF902302813A20045582C /* media.cpp in Sources */,
+				578DF902302813A20045582C /* media.mm in Sources */,
 				570781742B0C4D330082EB6E /* PWYubi.cpp in Sources */,
 				E6889E021EE4640F0023E376 /* cleanup.cpp in Sources */,
 				57658D7E2FA3C2B100DD0972 /* run.cpp in Sources */,
