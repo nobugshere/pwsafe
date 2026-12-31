@@ -39,13 +39,13 @@ class PWSHelp : public wxHtmlHelpController
 {
 public:
   static PWSHelp& PWSGetHelpInstance() {
-    static PWSHelp m_onlyOne;
-    return m_onlyOne;
+    static PWSHelp s_onlyOne;
+    return s_onlyOne;
   }
 
   bool AddBook(wxString book)
   {
-    if (book == m_lastAdd)
+    if (book == m_lastAdd)    // FIXME: Do I need this?
       return true;
 
     m_lastAdd = book;
@@ -55,8 +55,10 @@ public:
 private:
   PWSHelp() : wxHtmlHelpController(wxHF_DEFAULT_STYLE)
   {
+    SetTitleFormat("Password Safe Help: %s");
     wxEvtHandler::AddFilter(&m_linkFilter);
   }
+  ~PWSHelp() { wxEvtHandler::RemoveFilter(&m_linkFilter); }
   PWSHelp(const PWSHelp&) = delete;
   PWSHelp& operator=(const PWSHelp&) = delete;
 
