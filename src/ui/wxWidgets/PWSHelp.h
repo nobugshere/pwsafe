@@ -43,11 +43,6 @@ public:
     return s_onlyOne;
   }
 
-  bool AddBook(wxString book)
-  {
-    return wxHtmlHelpController::AddBook(book);
-  }
-
 private:
   PWSHelp() : wxHtmlHelpController(wxHF_DEFAULT_STYLE)
   {
