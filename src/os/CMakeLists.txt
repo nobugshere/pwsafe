@@ -53,7 +53,7 @@ endif ()
     mac/sleep.cpp
     mac/utf8conv.cpp
     mac/UUID.cpp
-    mac/media.cpp
+    mac/media.mm
     mac/pboard.mm
     )
   set (OS_YUBI_SRC unix/PWYubi.cpp)
@@ -93,3 +93,10 @@ endif()
 
 add_library(os STATIC ${OS_SRCS})
 target_link_libraries(os PRIVATE harden_interface)
+
+if (APPLE)
+  target_link_options(os INTERFACE
+    "SHELL:-weak_framework UniformTypeIdentifiers"
+    "SHELL:-weak_framework CoreServices"
+    )
+endif (APPLE)

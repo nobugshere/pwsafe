@@ -22,8 +22,9 @@ static const stringT unknown_type = L"unknown";
 stringT pws_os::GetMediaType(const stringT & sfilename)
 {
     // The UTType class is available in macOS 11 and up.  The older UTType* functions are
-    // deprecated and may be removed in the future.  This code is intended to be built
+    // deprecated and may be removed in the future.  This code is intended to compile
     // on 11+ but still execute on 10.14 for as long as that version can be targeted.
+    // This assumes the frameworks CoreServices and UniformTypeIdentifiers are weak linked.
     if (@available(macOS 11.0, *)) {
         NSString *path = [NSString stringWithUTF8String:pws_os::tomb(sfilename).c_str()];
         if (path == nil)
@@ -66,13 +67,16 @@ stringT pws_os::GetMediaType(const stringT & sfilename)
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Wdeprecated-declarations"
         CFStringRef mime_type = NULL;
+        // These two functions are flagged as deprecated as of Xcode 27
         if (UTTypeCreatePreferredIdentifierForTag != nullptr &&
             UTTypeCopyPreferredTagWithClass != nullptr) {
 
-            // Determine uniform type identifier. The string is a substitute for kUTTagClassFilenameExtension
+            // The following string constants are the deprecated symbols:
+            // kUTTagClassFilenameExtension and kUTTagClassMIMEType
+            // Determine uniform type identifier.
             CFStringRef uti = UTTypeCreatePreferredIdentifierForTag(CFSTR("public.filename-extension"), fileExtension, NULL);
             if (uti != NULL) {
-                // Get mime type from UTI.  The string is a substitute for kUTTagClassMIMEType
+                // Get mime type from UTI.
                 mime_type = UTTypeCopyPreferredTagWithClass(uti, CFSTR("public.mime-type"));
                 CFRelease(uti);
             }

@@ -2,6 +2,10 @@ cmake_minimum_required (VERSION 3.13...3.25) # 3.13 is used by Debian 10
 
 project (passwordsafe CXX C)
 
+if (APPLE)
+  enable_language(OBJCXX)
+endif (APPLE)
+
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 # wxWidgets 3.2.1 doesn't compile under C++17 on some distros.
