@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXAggregateTarget section */
@@ -51,34 +51,7 @@
 		57E951B42DE9377000DE9640 /* libcore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = E6ADB80311956A93004E2BE5 /* libcore.a */; };
 		57E951B52DE9377500DE9640 /* libos.a in Frameworks */ = {isa = PBXBuildFile; fileRef = E6ADB91C11956DD0004E2BE5 /* libos.a */; };
 		57E951B62DE937D200DE9640 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D3A7B67C254824C000E780B8 /* AppKit.framework */; };
-		57E9522F2DE93B7A00DE9640 /* ImportTextTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952202DE93B7A00DE9640 /* ImportTextTest.cpp */; };
-		57E952302DE93B7A00DE9640 /* KeyWrapTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952242DE93B7A00DE9640 /* KeyWrapTest.cpp */; };
-		57E952312DE93B7A00DE9640 /* OSTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952262DE93B7A00DE9640 /* OSTest.cpp */; };
-		57E952322DE93B7A00DE9640 /* FileV4Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9521D2DE93B7A00DE9640 /* FileV4Test.cpp */; };
-		57E952332DE93B7A00DE9640 /* UtilTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9522D2DE93B7A00DE9640 /* UtilTest.cpp */; };
-		57E952342DE93B7A00DE9640 /* ItemDataTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952222DE93B7A00DE9640 /* ItemDataTest.cpp */; };
-		57E952352DE93B7A00DE9640 /* MRUListTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952252DE93B7A00DE9640 /* MRUListTest.cpp */; };
-		57E952362DE93B7A00DE9640 /* HMAC_SHA1Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9521E2DE93B7A00DE9640 /* HMAC_SHA1Test.cpp */; };
-		57E952372DE93B7A00DE9640 /* SHA1Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952272DE93B7A00DE9640 /* SHA1Test.cpp */; };
-		57E952382DE93B7A00DE9640 /* TwoFishTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9522C2DE93B7A00DE9640 /* TwoFishTest.cpp */; };
-		57E952392DE93B7A00DE9640 /* AliasShortcutTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9520B2DE93B7A00DE9640 /* AliasShortcutTest.cpp */; };
-		57E9523A2DE93B7A00DE9640 /* FileEncDecTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9521B2DE93B7A00DE9640 /* FileEncDecTest.cpp */; };
-		57E9523B2DE93B7A00DE9640 /* AESTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9520A2DE93B7A00DE9640 /* AESTest.cpp */; };
-		57E9523C2DE93B7A00DE9640 /* FileV3Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9521C2DE93B7A00DE9640 /* FileV3Test.cpp */; };
-		57E9523D2DE93B7A00DE9640 /* BlowFishTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9520E2DE93B7A00DE9640 /* BlowFishTest.cpp */; };
-		57E9523E2DE93B7A00DE9640 /* coretest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952102DE93B7A00DE9640 /* coretest.cpp */; };
-		57E9523F2DE93B7A00DE9640 /* CommandsTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9520F2DE93B7A00DE9640 /* CommandsTest.cpp */; };
-		57E952402DE93B7A00DE9640 /* ValidateTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9522E2DE93B7A00DE9640 /* ValidateTest.cpp */; };
-		57E952412DE93B7A00DE9640 /* TOTPTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9522B2DE93B7A00DE9640 /* TOTPTest.cpp */; };
-		57E952422DE93B7A00DE9640 /* SHA256Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952282DE93B7A00DE9640 /* SHA256Test.cpp */; };
-		57E952432DE93B7A00DE9640 /* StringXTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952292DE93B7A00DE9640 /* StringXTest.cpp */; };
-		57E952442DE93B7A00DE9640 /* Base32Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9520D2DE93B7A00DE9640 /* Base32Test.cpp */; };
-		57E952452DE93B7A00DE9640 /* ItemAttTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952212DE93B7A00DE9640 /* ItemAttTest.cpp */; };
-		57E952462DE93B7A00DE9640 /* ItemFieldTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E952232DE93B7A00DE9640 /* ItemFieldTest.cpp */; };
-		57E952472DE93B7A00DE9640 /* HMAC_SHA256Test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9521F2DE93B7A00DE9640 /* HMAC_SHA256Test.cpp */; };
-		57E952482DE93B7A00DE9640 /* AuxParseTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57E9520C2DE93B7A00DE9640 /* AuxParseTest.cpp */; };
 		57F0A1B32E12345600ABCDEF /* CustomFields.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57F0A1B12E12345600ABCDEF /* CustomFields.cpp */; };
-		57FAAAA12E13000100DE9640 /* ImportXmlTest.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 57FAAAA02E13000100DE9640 /* ImportXmlTest.cpp */; };
 		6FF5D4A11DA14EE80032F5B6 /* PasswordSubsetDlg.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6FF5D49D1DA14AB20032F5B6 /* PasswordSubsetDlg.cpp */; };
 		89A146668BFBBDB52F97EB58 /* TotpCore.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8DA345B998C630600DF46F90 /* TotpCore.cpp */; };
 		8ED7E1C429D9F24C0012034B /* SetDatabaseIdDlg.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8ED7E1C329D9F24C0012034B /* SetDatabaseIdDlg.cpp */; };
@@ -412,44 +385,8 @@
 		57CC07053033D4FC005C4A29 /* PWSLocale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PWSLocale.h; sourceTree = "<group>"; };
 		57D3F0072B782AF600E4A662 /* version.in */ = {isa = PBXFileReference; lastKnownFileType = text; name = version.in; path = ../src/ui/wxWidgets/version.in; sourceTree = "<group>"; };
 		57D4306E303D3B1300867684 /* PWSLocale.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = PWSLocale.cpp; sourceTree = "<group>"; };
-		57E9520A2DE93B7A00DE9640 /* AESTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AESTest.cpp; path = ../src/test/AESTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9520B2DE93B7A00DE9640 /* AliasShortcutTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AliasShortcutTest.cpp; path = ../src/test/AliasShortcutTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9520C2DE93B7A00DE9640 /* AuxParseTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AuxParseTest.cpp; path = ../src/test/AuxParseTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9520D2DE93B7A00DE9640 /* Base32Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Base32Test.cpp; path = ../src/test/Base32Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E9520E2DE93B7A00DE9640 /* BlowFishTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = BlowFishTest.cpp; path = ../src/test/BlowFishTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9520F2DE93B7A00DE9640 /* CommandsTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = CommandsTest.cpp; path = ../src/test/CommandsTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952102DE93B7A00DE9640 /* coretest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = coretest.cpp; path = ../src/test/coretest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952122DE93B7A00DE9640 /* filter_for_test.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = filter_for_test.xml; sourceTree = "<group>"; };
-		57E952132DE93B7A00DE9640 /* image1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image1.jpg; sourceTree = "<group>"; };
-		57E952142DE93B7A00DE9640 /* import-text-unit-test1.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "import-text-unit-test1.txt"; sourceTree = "<group>"; };
-		57E952152DE93B7A00DE9640 /* import-text-unit-test2.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = "import-text-unit-test2.csv"; sourceTree = "<group>"; };
-		57E952162DE93B7A00DE9640 /* import-text-unit-test3.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = "import-text-unit-test3.csv"; sourceTree = "<group>"; };
-		57E952172DE93B7A00DE9640 /* import-text-unit-test4.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = "import-text-unit-test4.csv"; sourceTree = "<group>"; };
-		57E952182DE93B7A00DE9640 /* import-text-unit-test5.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = "import-text-unit-test5.csv"; sourceTree = "<group>"; };
-		57E952192DE93B7A00DE9640 /* text1.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = text1.txt; sourceTree = "<group>"; };
-		57E9521B2DE93B7A00DE9640 /* FileEncDecTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = FileEncDecTest.cpp; path = ../src/test/FileEncDecTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9521C2DE93B7A00DE9640 /* FileV3Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = FileV3Test.cpp; path = ../src/test/FileV3Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E9521D2DE93B7A00DE9640 /* FileV4Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = FileV4Test.cpp; path = ../src/test/FileV4Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E9521E2DE93B7A00DE9640 /* HMAC_SHA1Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = HMAC_SHA1Test.cpp; path = ../src/test/HMAC_SHA1Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E9521F2DE93B7A00DE9640 /* HMAC_SHA256Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = HMAC_SHA256Test.cpp; path = ../src/test/HMAC_SHA256Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E952202DE93B7A00DE9640 /* ImportTextTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = ImportTextTest.cpp; path = ../src/test/ImportTextTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952212DE93B7A00DE9640 /* ItemAttTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = ItemAttTest.cpp; path = ../src/test/ItemAttTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952222DE93B7A00DE9640 /* ItemDataTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = ItemDataTest.cpp; path = ../src/test/ItemDataTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952232DE93B7A00DE9640 /* ItemFieldTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = ItemFieldTest.cpp; path = ../src/test/ItemFieldTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952242DE93B7A00DE9640 /* KeyWrapTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = KeyWrapTest.cpp; path = ../src/test/KeyWrapTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952252DE93B7A00DE9640 /* MRUListTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = MRUListTest.cpp; path = ../src/test/MRUListTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952262DE93B7A00DE9640 /* OSTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = OSTest.cpp; path = ../src/test/OSTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E952272DE93B7A00DE9640 /* SHA1Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = SHA1Test.cpp; path = ../src/test/SHA1Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E952282DE93B7A00DE9640 /* SHA256Test.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = SHA256Test.cpp; path = ../src/test/SHA256Test.cpp; sourceTree = SOURCE_ROOT; };
-		57E952292DE93B7A00DE9640 /* StringXTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = StringXTest.cpp; path = ../src/test/StringXTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9522A2DE93B7A00DE9640 /* TestCommon.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = TestCommon.h; path = ../src/test/TestCommon.h; sourceTree = SOURCE_ROOT; };
-		57E9522B2DE93B7A00DE9640 /* TOTPTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = TOTPTest.cpp; path = ../src/test/TOTPTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9522C2DE93B7A00DE9640 /* TwoFishTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = TwoFishTest.cpp; path = ../src/test/TwoFishTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9522D2DE93B7A00DE9640 /* UtilTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = UtilTest.cpp; path = ../src/test/UtilTest.cpp; sourceTree = SOURCE_ROOT; };
-		57E9522E2DE93B7A00DE9640 /* ValidateTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = ValidateTest.cpp; path = ../src/test/ValidateTest.cpp; sourceTree = SOURCE_ROOT; };
 		57F0A1B12E12345600ABCDEF /* CustomFields.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = CustomFields.cpp; sourceTree = "<group>"; };
 		57F0A1B22E12345600ABCDEF /* CustomFields.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CustomFields.h; sourceTree = "<group>"; };
-		57FAAAA02E13000100DE9640 /* ImportXmlTest.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = ImportXmlTest.cpp; path = ../src/test/ImportXmlTest.cpp; sourceTree = SOURCE_ROOT; };
 		5BE1417792CF637AD3D45F4D /* base32.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = base32.cpp; path = crypto/external/Chromium/base32.cpp; sourceTree = "<group>"; };
 		6FF5D49D1DA14AB20032F5B6 /* PasswordSubsetDlg.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PasswordSubsetDlg.cpp; sourceTree = "<group>"; };
 		6FF5D49E1DA14AB20032F5B6 /* PasswordSubsetDlg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PasswordSubsetDlg.h; sourceTree = "<group>"; };
@@ -1021,6 +958,21 @@
 		E6F8DC211D132657007DFBEC /* RUEList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RUEList.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5769DD2630E87A0C001622B8 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				gridpane.cpp,
+				Makefile,
+			);
+			target = 579723502DDD5E5A001582BE /* coretest */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5769DD0430E879B5001622B8 /* test */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (5769DD2630E87A0C001622B8 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); name = test; path = ../src/test; sourceTree = SOURCE_ROOT; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		5762BC152DE7E26800322CA5 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
@@ -1089,57 +1041,13 @@
 			name = Workflows;
 			sourceTree = "<group>";
 		};
-		57E952092DE93B3600DE9640 /* coretest */ = {
+		5769DD2530E879DA001622B8 /* coretest */ = {
 			isa = PBXGroup;
 			children = (
-				57E9521A2DE93B7A00DE9640 /* data */,
-				57E9520A2DE93B7A00DE9640 /* AESTest.cpp */,
-				57E9520B2DE93B7A00DE9640 /* AliasShortcutTest.cpp */,
-				57E9520C2DE93B7A00DE9640 /* AuxParseTest.cpp */,
-				57E9520D2DE93B7A00DE9640 /* Base32Test.cpp */,
-				57E9520E2DE93B7A00DE9640 /* BlowFishTest.cpp */,
-				57E9520F2DE93B7A00DE9640 /* CommandsTest.cpp */,
-				57E952102DE93B7A00DE9640 /* coretest.cpp */,
-				57E9521B2DE93B7A00DE9640 /* FileEncDecTest.cpp */,
-				57E9521C2DE93B7A00DE9640 /* FileV3Test.cpp */,
-				57E9521D2DE93B7A00DE9640 /* FileV4Test.cpp */,
-				57E9521E2DE93B7A00DE9640 /* HMAC_SHA1Test.cpp */,
-				57E9521F2DE93B7A00DE9640 /* HMAC_SHA256Test.cpp */,
-				57FAAAA02E13000100DE9640 /* ImportXmlTest.cpp */,
-				57E952202DE93B7A00DE9640 /* ImportTextTest.cpp */,
-				57E952212DE93B7A00DE9640 /* ItemAttTest.cpp */,
-				57E952222DE93B7A00DE9640 /* ItemDataTest.cpp */,
-				57E952232DE93B7A00DE9640 /* ItemFieldTest.cpp */,
-				57E952242DE93B7A00DE9640 /* KeyWrapTest.cpp */,
-				57E952252DE93B7A00DE9640 /* MRUListTest.cpp */,
-				57E952262DE93B7A00DE9640 /* OSTest.cpp */,
-				57E952272DE93B7A00DE9640 /* SHA1Test.cpp */,
-				57E952282DE93B7A00DE9640 /* SHA256Test.cpp */,
-				57E952292DE93B7A00DE9640 /* StringXTest.cpp */,
-				57E9522A2DE93B7A00DE9640 /* TestCommon.h */,
-				57E9522B2DE93B7A00DE9640 /* TOTPTest.cpp */,
-				57E9522C2DE93B7A00DE9640 /* TwoFishTest.cpp */,
-				57E9522D2DE93B7A00DE9640 /* UtilTest.cpp */,
-				57E9522E2DE93B7A00DE9640 /* ValidateTest.cpp */,
+				5769DD0430E879B5001622B8 /* test */,
 			);
-			name = coretest;
+			path = coretest;
 			sourceTree = "<group>";
-		};
-		57E9521A2DE93B7A00DE9640 /* data */ = {
-			isa = PBXGroup;
-			children = (
-				57E952122DE93B7A00DE9640 /* filter_for_test.xml */,
-				57E952132DE93B7A00DE9640 /* image1.jpg */,
-				57E952142DE93B7A00DE9640 /* import-text-unit-test1.txt */,
-				57E952152DE93B7A00DE9640 /* import-text-unit-test2.csv */,
-				57E952162DE93B7A00DE9640 /* import-text-unit-test3.csv */,
-				57E952172DE93B7A00DE9640 /* import-text-unit-test4.csv */,
-				57E952182DE93B7A00DE9640 /* import-text-unit-test5.csv */,
-				57E952192DE93B7A00DE9640 /* text1.txt */,
-			);
-			name = data;
-			path = ../src/test/data;
-			sourceTree = SOURCE_ROOT;
 		};
 		D395E037264FEDD200F049B1 /* Pugi */ = {
 			isa = PBXGroup;
@@ -1577,7 +1485,7 @@
 				E6EE837D11E87CD200B01518 /* os */,
 				E6ADB9A411957099004E2BE5 /* wxWidgets */,
 				E66D29301D02B49B00C9BCBF /* pwsafe-cli */,
-				57E952092DE93B3600DE9640 /* coretest */,
+				5769DD2530E879DA001622B8 /* coretest */,
 				E6ADB80411956A93004E2BE5 /* Products */,
 				E0A70B9921C905A500A2FEA8 /* Frameworks */,
 			);
@@ -2005,6 +1913,9 @@
 				579723512DDD5E5A001582BE /* PBXTargetDependency */,
 				579723532DDD5E5A001582BE /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				5769DD0430E879B5001622B8 /* test */,
+			);
 			name = coretest;
 			productName = "pwsafe-cli";
 			productReference = 5797236C2DDD5E5A001582BE /* coretest */;
@@ -2241,33 +2152,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				57FAAAA12E13000100DE9640 /* ImportXmlTest.cpp in Sources */,
-				57E9522F2DE93B7A00DE9640 /* ImportTextTest.cpp in Sources */,
-				57E952302DE93B7A00DE9640 /* KeyWrapTest.cpp in Sources */,
-				57E952312DE93B7A00DE9640 /* OSTest.cpp in Sources */,
-				57E952322DE93B7A00DE9640 /* FileV4Test.cpp in Sources */,
-				57E952332DE93B7A00DE9640 /* UtilTest.cpp in Sources */,
-				57E952342DE93B7A00DE9640 /* ItemDataTest.cpp in Sources */,
-				57E952352DE93B7A00DE9640 /* MRUListTest.cpp in Sources */,
-				57E952362DE93B7A00DE9640 /* HMAC_SHA1Test.cpp in Sources */,
-				57E952372DE93B7A00DE9640 /* SHA1Test.cpp in Sources */,
-				57E952382DE93B7A00DE9640 /* TwoFishTest.cpp in Sources */,
-				57E952392DE93B7A00DE9640 /* AliasShortcutTest.cpp in Sources */,
-				57E9523A2DE93B7A00DE9640 /* FileEncDecTest.cpp in Sources */,
-				57E9523B2DE93B7A00DE9640 /* AESTest.cpp in Sources */,
-				57E9523C2DE93B7A00DE9640 /* FileV3Test.cpp in Sources */,
-				57E9523D2DE93B7A00DE9640 /* BlowFishTest.cpp in Sources */,
-				57E9523E2DE93B7A00DE9640 /* coretest.cpp in Sources */,
-				57E9523F2DE93B7A00DE9640 /* CommandsTest.cpp in Sources */,
-				57E952402DE93B7A00DE9640 /* ValidateTest.cpp in Sources */,
-				57E952412DE93B7A00DE9640 /* TOTPTest.cpp in Sources */,
-				57E952422DE93B7A00DE9640 /* SHA256Test.cpp in Sources */,
-				57E952432DE93B7A00DE9640 /* StringXTest.cpp in Sources */,
-				57E952442DE93B7A00DE9640 /* Base32Test.cpp in Sources */,
-				57E952452DE93B7A00DE9640 /* ItemAttTest.cpp in Sources */,
-				57E952462DE93B7A00DE9640 /* ItemFieldTest.cpp in Sources */,
-				57E952472DE93B7A00DE9640 /* HMAC_SHA256Test.cpp in Sources */,
-				57E952482DE93B7A00DE9640 /* AuxParseTest.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
